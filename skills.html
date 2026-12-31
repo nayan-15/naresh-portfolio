@@ -1,0 +1,743 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills | Naresh Pradhan</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      color: #172b4d;
+      background: linear-gradient(135deg, #ffffff, #e8f3ff);
+      min-height: 100vh;
+    }
+
+    /* NAVIGATION */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    min-height: 80px;
+    padding: 0 3%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(25,45,70,0.09);
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+.logo {
+    color: #172033;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.logo span {
+    color: #2874e8;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 31px;
+}
+
+.nav-links a {
+    color: #4b5563;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #2874e8;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    max-width: 1450px;
+    margin: auto;
+    padding: 65px 4% 90px;
+}
+
+/* INTRODUCTION - NO BOX */
+
+.intro-section {
+    margin-bottom: 75px;
+    padding: 15px 0;
+}
+
+.intro-section p {
+    max-width: 1150px;
+
+    color: #64748b;
+    font-size: 21px;
+    line-height: 1.9;
+}
+
+/* SECTION HEADINGS */
+
+.section {
+    margin-bottom: 75px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 27px;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    letter-spacing: -1.5px;
+    color: #172033;
+}
+
+.section-heading span {
+    color: #2874e8;
+    font-size: 27px;
+}
+
+/* COLLECTION GRID */
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+/* COLLECTION CARDS */
+
+.category-card {
+    min-height: 145px;
+    padding: 25px;
+
+    background: rgba(255,255,255,0.85);
+
+    border: 1px solid #dcecff;
+    border-radius: 17px;
+
+    box-shadow: 0 8px 25px rgba(40,116,232,0.04);
+
+    transition: 0.25s;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    border-color: #91c8f7;
+
+    box-shadow:
+        0 12px 30px rgba(40,116,232,0.10);
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 22px;
+}
+
+.card-top h3 {
+    font-size: 17px;
+    color: #16a34a;
+}
+
+.star {
+    color: #2874e8;
+    font-size: 24px;
+}
+
+.card-value {
+    color: #172033;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+/* STATISTICS */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: 0.85fr 1.5fr;
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.stat-card {
+    min-height: 175px;
+    padding: 28px;
+
+    border-radius: 17px;
+    border: 1px solid #dcecff;
+
+    background: rgba(255,255,255,0.85);
+
+    box-shadow: 0 8px 25px rgba(40,116,232,0.04);
+
+    transition: 0.25s;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    border-color: #91c8f7;
+}
+
+.stat-card p {
+    color: #748397;
+    font-size: 19px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.stat-card h3 {
+    color: #2874e8;
+    font-size: 52px;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.stat-card h3 span {
+    font-size: 25px;
+    letter-spacing: 0;
+}
+
+/* RESPONSIVE DESIGN */
+
+
+
+    /* Main container */
+    .container {
+      width: 88%;
+      max-width: 1200px;
+      margin: 50px auto 80px;
+    }
+
+    .intro {
+      margin-bottom: 55px;
+    }
+
+    .intro h1 {
+      font-size: clamp(42px, 6vw, 65px);
+      margin-bottom: 20px;
+      color: #172b4d;
+    }
+
+    .intro p {
+      max-width: 750px;
+      font-size: 18px;
+      line-height: 1.8;
+      color: #64748b;
+    }
+
+    /* Section headings */
+    .section {
+      margin-bottom: 65px;
+    }
+
+    .section-heading {
+      margin-bottom: 25px;
+    }
+
+    .section-heading h2 {
+      font-size: 28px;
+      color: #174f83;
+      margin-bottom: 9px;
+    }
+
+    .section-heading p {
+      font-size: 15px;
+      color: #72829a;
+      line-height: 1.6;
+    }
+
+    /* Skills grid */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .skill-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid #c9e2f8;
+      border-radius: 16px;
+      padding: 23px;
+      display: flex;
+      align-items: center;
+      gap: 17px;
+      transition: 0.3s ease;
+    }
+
+    .skill-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(30, 100, 160, 0.10);
+    }
+
+    .skill-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 12px;
+      background: #e8f3ff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 23px;
+      color: #1769aa;
+      font-weight: bold;
+    }
+
+    .skill-card h3 {
+      color: #173f70;
+      font-size: 17px;
+      margin-bottom: 6px;
+    }
+
+    .skill-card p {
+      color: #72829a;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    /* Project cards */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .project-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid #c9e2f8;
+      border-radius: 17px;
+      overflow: hidden;
+      transition: 0.3s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 28px rgba(30, 100, 160, 0.12);
+    }
+
+    .project-image {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      display: block;
+      background: #dcecff;
+    }
+
+    .project-content {
+      padding: 22px;
+    }
+
+    .project-label {
+      display: inline-block;
+      background: #e8f3ff;
+      color: #1769aa;
+      padding: 6px 11px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: bold;
+      margin-bottom: 13px;
+    }
+
+    .project-content h3 {
+      color: #173f70;
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    .project-content p {
+      color: #72829a;
+      font-size: 14px;
+      line-height: 1.7;
+      margin-bottom: 17px;
+    }
+
+    .project-link {
+      color: #1769aa;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .project-link:hover {
+      color: #12578f;
+    }
+
+    /* Other skills */
+    .other-skills {
+      background: rgba(255, 255, 255, 0.75);
+      border: 1px solid #c9e2f8;
+      border-radius: 16px;
+      padding: 25px;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .tag {
+      background: #e8f3ff;
+      color: #1769aa;
+      padding: 11px 17px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    /* Responsive */
+    @media (max-width: 850px) {
+      .skills-grid,
+      .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 550px) {
+
+      .navbar {
+        height: auto;
+        padding: 18px 5%;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .nav-links {
+        width: 100%;
+        gap: 19px;
+        overflow-x: auto;
+      }
+
+      .nav-links a {
+        white-space: nowrap;
+      }
+
+.container {
+        width: 90%;
+        margin-top: 30px;
+      }
+
+      .intro p {
+        font-size: 16px;
+      }
+
+      .skills-grid,
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .section-heading h2 {
+        font-size: 24px;
+      }
+    }
+footer {
+    text-align: center;
+    padding: 22px 15px;
+    color: #7b8492;
+    font-size: 14px;
+    border-top: 1px solid rgba(25,45,70,0.09);
+}
+  </style>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+
+    <a href="index.html" class="logo">
+        naresh<span>.</span>
+    </a>
+
+    <nav class="nav-links">
+
+        <a href="index.html">Home</a>
+
+        <a href="brain-b.html">Brain B.</a>
+
+        <a href="skills.html" class="active">Skills</a>
+
+        <a href="sports.html">Sports</a>
+
+        <a href="travel.html">Travel</a>
+
+        <a href="contact.html">Contact</a>
+
+    </nav>
+
+</header>
+
+
+  <main class="container">
+
+    <!-- Introduction -->
+    <section class="intro">
+      <h1>Skills & Creativity</h1>
+
+      <p>
+        Learning, creating, and experimenting with different tools. From graphic design and video editing to AI-powered creativity and productivity, I enjoy finding smarter ways to work and turning ideas into something real.
+         Here's a little collection of what I can do and what I'm building.
+      </p>
+    </section>
+
+
+    <!-- Creative Skills -->
+    <section class="section">
+
+      <div class="section-heading">
+        <h2>Creative & Editing Skills</h2>
+        <p>Tools I use to bring creative ideas to life.</p>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <div class="skill-icon">Ps</div>
+          <div>
+            <h3>Adobe Photoshop</h3>
+            <p>Photo editing and graphic design.</p>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">Ai</div>
+          <div>
+            <h3>Adobe Illustrator</h3>
+            <p>Vector graphics and illustrations.</p>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">Pr</div>
+          <div>
+            <h3>Premiere Pro</h3>
+            <p>Video editing and storytelling.</p>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">C</div>
+          <div>
+            <h3>CapCut</h3>
+            <p>Short-form video editing and content.</p>
+          </div>
+        </div>
+
+        <div class="skill-card">
+  <div class="skill-icon">X</div>
+  <div>
+    <h3>Microsoft Excel</h3>
+    <p>Data organization, spreadsheets and basic data analysis.</p>
+  </div>
+</div>
+
+<div class="skill-card">
+  <div class="skill-icon">P</div>
+  <div>
+    <h3>Microsoft PowerPoint</h3>
+    <p>Presentation design and visual storytelling.</p>
+  </div>
+</div>
+
+      </div>
+
+    </section>
+
+
+    <!-- AI Skills -->
+    <section class="section">
+
+      <div class="section-heading">
+        <h2>AI & Digital Tools</h2>
+        <p>Exploring technology to work smarter and create better.</p>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <div class="skill-icon">AI</div>
+          <div>
+            <h3>ChatGPT</h3>
+            <p>Research, brainstorming and AI-assisted creation.</p>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">11</div>
+          <div>
+            <h3>ElevenLabs</h3>
+            <p>AI voice generation and audio creation.</p>
+          </div>
+        </div>
+
+   <!-- Midjourney -->
+<div class="skill-card">
+  <div class="skill-icon">MJ</div>
+  <div>
+    <h3>Midjourney</h3>
+    <p>AI image generation and creative visual exploration.</p>
+  </div>
+</div>
+
+      </div>
+
+    </section>
+
+
+    <!-- Personal Projects -->
+    <section class="section">
+
+      <div class="section-heading">
+        <h2>My Projects & Hustles</h2>
+        <p>
+          Not just learning skills — putting them into practice.
+          These are some of the platforms and projects I'm building.
+        </p>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- YouTube -->
+        <div class="project-card">
+
+          <img
+  class="project-image"
+  src="images/youtube.jpg"
+  alt="youtube content creation"
+>
+
+          <div class="project-content">
+            <span class="project-label">Content Creation</span>
+
+            <h3>YouTube Channel</h3>
+
+            <p>
+              Creating, experimenting, and sharing content while
+              developing my video production and storytelling skills.
+            </p>
+
+            <a
+              href="https://www.youtube.com/@NareshDesigns8848"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-link">
+              Visit Channel →
+            </a>
+          </div>
+
+        </div>
+
+
+        <!-- Facebook -->
+        <div class="project-card">
+
+          <img
+  class="project-image"
+  src="images/facebook.jpg"
+  alt="My Facebook page"
+>
+
+          <div class="project-content">
+            <span class="project-label">Social Media</span>
+
+            <h3>Facebook Page</h3>
+
+            <p>
+              Building a social media presence, sharing content,
+              and learning how to connect with an audience.
+            </p>
+
+            <a
+              href="https://www.facebook.com/cardiackid8848/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-link">
+              Visit Page →
+            </a>
+          </div>
+
+        </div>
+
+
+        <!-- Instagram -->
+        <div class="project-card">
+
+          <img
+  class="project-image"
+  src="images/instagram.jpg"
+  alt="My Instagram page"
+>
+
+          <div class="project-content">
+            <span class="project-label">Digital Creativity</span>
+
+            <h3>Instagram Page</h3>
+
+            <p>
+              Exploring visual storytelling, creative posts,
+              reels, and building an online presence.
+            </p>
+
+            <a
+              href="https://www.instagram.com/nareshdesign.np/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-link">
+              Visit Page →
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- More Skills -->
+    <section class="section">
+
+      <div class="section-heading">
+        <h2>More About What I Do</h2>
+        <p>Other areas I'm interested in and continuously developing.</p>
+      </div>
+
+      <div class="other-skills">
+        <span class="tag">Creative Thinking</span>
+        <span class="tag">Content Creation</span>
+        <span class="tag">Video Editing</span>
+        <span class="tag">Graphic Design</span>
+        <span class="tag">AI Exploration</span>
+        <span class="tag">Social Media</span>
+        <span class="tag">Research</span>
+        <span class="tag">Continuous Learning</span>
+      </div>
+
+    </section>
+
+  </main>
+
+<footer>
+    © Copyright Naresh Pradhan · 2026
+</footer>
+
+</body>
+</html>

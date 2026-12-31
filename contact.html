@@ -1,0 +1,536 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Naresh Pradhan</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      color: #172b4d;
+      background: linear-gradient(135deg, #ffffff, #e8f3ff);
+      min-height: 100vh;
+    }
+
+    /* NAVIGATION */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    min-height: 80px;
+    padding: 0 3%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(25,45,70,0.09);
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+.logo {
+    color: #172033;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.logo span {
+    color: #2874e8;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 31px;
+}
+
+.nav-links a {
+    color: #4b5563;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #2874e8;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    max-width: 1450px;
+    margin: auto;
+    padding: 65px 4% 90px;
+}
+
+/* INTRODUCTION - NO BOX */
+
+.intro-section {
+    margin-bottom: 75px;
+    padding: 15px 0;
+}
+
+.intro-section p {
+    max-width: 1150px;
+
+    color: #64748b;
+    font-size: 21px;
+    line-height: 1.9;
+}
+
+/* SECTION HEADINGS */
+
+.section {
+    margin-bottom: 75px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 27px;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    letter-spacing: -1.5px;
+    color: #172033;
+}
+
+.section-heading span {
+    color: #2874e8;
+    font-size: 27px;
+}
+
+/* COLLECTION GRID */
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+/* COLLECTION CARDS */
+
+.category-card {
+    min-height: 145px;
+    padding: 25px;
+
+    background: rgba(255,255,255,0.85);
+
+    border: 1px solid #dcecff;
+    border-radius: 17px;
+
+    box-shadow: 0 8px 25px rgba(40,116,232,0.04);
+
+    transition: 0.25s;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    border-color: #91c8f7;
+
+    box-shadow:
+        0 12px 30px rgba(40,116,232,0.10);
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 22px;
+}
+
+.card-top h3 {
+    font-size: 17px;
+    color: #16a34a;
+}
+
+.star {
+    color: #2874e8;
+    font-size: 24px;
+}
+
+.card-value {
+    color: #172033;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+/* STATISTICS */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: 0.85fr 1.5fr;
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.stat-card {
+    min-height: 175px;
+    padding: 28px;
+
+    border-radius: 17px;
+    border: 1px solid #dcecff;
+
+    background: rgba(255,255,255,0.85);
+
+    box-shadow: 0 8px 25px rgba(40,116,232,0.04);
+
+    transition: 0.25s;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    border-color: #91c8f7;
+}
+
+.stat-card p {
+    color: #748397;
+    font-size: 19px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.stat-card h3 {
+    color: #2874e8;
+    font-size: 52px;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.stat-card h3 span {
+    font-size: 25px;
+    letter-spacing: 0;
+}
+
+/* RESPONSIVE DESIGN */
+
+
+
+    /* Contact section */
+    .container {
+      width: 88%;
+      max-width: 1100px;
+      margin: 65px auto 80px;
+    }
+
+    h1 {
+      font-size: clamp(42px, 6vw, 65px);
+      color: #172b4d;
+      margin-bottom: 25px;
+    }
+
+    .intro {
+      font-size: 18px;
+      line-height: 1.7;
+      color: #64748b;
+      max-width: 650px;
+      margin-bottom: 40px;
+    }
+
+    .divider {
+      border: none;
+      border-top: 1px solid #d7e2ed;
+      margin-bottom: 50px;
+    }
+
+    /* Social links */
+    .social-links {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 55px;
+    }
+
+    .social-button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 20px;
+      border: 1px solid #d9e2ec;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.8);
+      color: #263b59;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .social-button:hover {
+      background: #e8f3ff;
+      border-color: #8abce5;
+      transform: translateY(-3px);
+    }
+
+    .social-button img {
+      width: 19px;
+      height: 19px;
+      object-fit: contain;
+    }
+
+    /* Contact form */
+    .form-title {
+      font-size: 18px;
+      color: #64748b;
+      margin-bottom: 35px;
+    }
+
+    .contact-form {
+      max-width: 560px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 14px;
+      font-weight: bold;
+      color: #263b59;
+      margin-bottom: 10px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 14px;
+      border: 1px solid #d9e2ec;
+      border-radius: 9px;
+      background: #f8fafc;
+      color: #263b59;
+      font-family: Arial, sans-serif;
+      font-size: 15px;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+      border-color: #2785cf;
+      background: white;
+    }
+
+    .form-group textarea {
+      height: 120px;
+      resize: vertical;
+    }
+
+    .send-button {
+      background: #267c56;
+      color: white;
+      border: none;
+      border-radius: 9px;
+      padding: 14px 25px;
+      font-size: 15px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .send-button:hover {
+      background: #1e6345;
+      transform: translateY(-2px);
+    }
+
+    /* Mobile responsive */
+    @media (max-width: 600px) {
+
+      .navbar {
+        height: auto;
+        padding: 18px 5%;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .nav-links {
+        width: 100%;
+        gap: 19px;
+        overflow-x: auto;
+      }
+
+      .nav-links a {
+        white-space: nowrap;
+      }
+
+.container {
+        width: 90%;
+        margin-top: 40px;
+      }
+
+      .intro {
+        font-size: 16px;
+      }
+
+      .social-links {
+        gap: 10px;
+      }
+
+      .social-button {
+        padding: 12px 14px;
+        font-size: 13px;
+      }
+    }
+    footer {
+    text-align: center;
+    padding: 22px 15px;
+    color: #7b8492;
+    font-size: 14px;
+    border-top: 1px solid rgba(25,45,70,0.09);
+}
+  </style>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+
+    <a href="index.html" class="logo">
+        naresh<span>.</span>
+    </a>
+
+    <nav class="nav-links">
+
+        <a href="index.html">Home</a>
+
+        <a href="brain-b.html">Brain B.</a>
+
+        <a href="skills.html">Skills</a>
+
+        <a href="sports.html">Sports</a>
+
+        <a href="travel.html">Travel</a>
+
+        <a href="contact.html" class="active">Contact</a>
+
+    </nav>
+
+</header>
+
+  <!-- Contact section -->
+  <main class="container">
+
+    <h1>Let's connect</h1>
+
+    <p class="intro">
+      Open to new ideas, creative projects, and meaningful connections. Let's make something happen.
+    </p>
+
+    <hr class="divider">
+
+    <!-- Social media links -->
+    <div class="social-links">
+
+      <a href="https://www.facebook.com/nayan.pradhan.35325/"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="social-button">
+        <img src="https://cdn.simpleicons.org/facebook/1877F2" alt="Facebook">
+        Facebook
+      </a>
+
+      <a href="https://www.instagram.com/nareshpradhan_8848/"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="social-button">
+        <img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram">
+        Instagram
+      </a>
+
+      <a href="https://www.linkedin.com/in/naresh-pradhan-0684ba2a2/"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="social-button">
+        <img src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="LinkedIn">
+        LinkedIn
+      </a>
+
+      <a href="https://www.behance.net/nayanpradhan"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="social-button">
+        <img src="https://cdn.simpleicons.org/behance/1769FF" alt="Behance">
+        Behance
+      </a>
+
+      <a href="https://github.com/nayan-15"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="social-button">
+        <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub">
+        GitHub
+      </a>
+
+    </div>
+
+    <!-- Contact form -->
+    <h3 class="form-title">Or send me a message directly:</h3>
+
+    <form class="contact-form"
+          action="YOUR_FORM_ENDPOINT"
+          method="POST">
+
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Your name"
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="your@email.com"
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea
+          id="message"
+          name="message"
+          placeholder="What's on your mind?"
+          required
+        ></textarea>
+      </div>
+
+      <button type="submit" class="send-button">
+        Send Message
+      </button>
+
+    </form>
+
+ </main>
+
+<footer>
+    © Copyright Naresh Pradhan · 2026
+</footer>
+
+</body>
+</html>

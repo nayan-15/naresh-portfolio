@@ -1,0 +1,713 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Naresh Pradhan | Home</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #172033;
+    min-height: 100vh;
+    background: linear-gradient(
+        115deg,
+        #ffffff 0%,
+        #f7fbff 48%,
+        #dff3ff 100%
+    );
+}
+
+/* NAVIGATION */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    min-height: 80px;
+    padding: 0 3%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(25,45,70,0.09);
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.logo {
+    color: #172033;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.logo span {
+    color: #2874e8;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 31px;
+}
+
+.nav-links a {
+    color: #4b5563;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #2874e8;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: calc(100vh - 125px);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 0;
+    padding: 55px 3% 65px;
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 720px;
+    position: relative;
+    z-index: 2;
+}
+
+/* LABEL */
+
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 16px;
+    margin-bottom: 32px;
+    border: 1px solid #dcecff;
+    border-radius: 30px;
+    background: rgba(255,255,255,0.7);
+    color: #2868bd;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+    box-shadow: 0 5px 18px rgba(50,120,200,0.06);
+}
+
+.eyebrow::before {
+    content: "";
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #45bce9;
+    box-shadow: 0 0 0 4px rgba(69,188,233,0.12);
+}
+
+/* HEADING */
+
+h1 {
+    margin-bottom: 29px;
+    color: #171f31;
+    font-size: clamp(58px, 6.5vw, 88px);
+    line-height: 1.02;
+    letter-spacing: -5px;
+    font-weight: 850;
+}
+
+h1 span {
+    display: block;
+    color: #2874e8;
+}
+
+/* DESCRIPTION */
+
+.intro {
+    max-width: 650px;
+    color: #7b8492;
+    font-size: 19px;
+    line-height: 1.9;
+    margin-bottom: 34px;
+}
+
+/* BUTTON */
+
+.cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    padding: 17px 23px;
+    border-radius: 13px;
+    color: white;
+    background: linear-gradient(110deg,#2868e8,#40b9df);
+    box-shadow: 0 10px 22px rgba(42,126,220,0.18);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 700;
+    transition: 0.2s;
+}
+
+.cta:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 25px rgba(42,126,220,0.25);
+}
+
+/* TRANSPARENT PROFILE IMAGE */
+
+.hero-visual {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    position: relative;
+    min-height: 650px;
+    width: 100%;
+}
+
+.profile-image {
+    position: relative;
+    z-index: 1;
+    display: block;
+    width: 100%;
+    max-width: 520px;
+    height: auto;
+    object-fit: contain;
+    object-position: bottom center;
+}
+
+/* DECORATIVE DOTS */
+
+.dot {
+    position: absolute;
+    z-index: 0;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background: #42bce9;
+    box-shadow: 0 0 0 7px rgba(66,188,233,0.10);
+}
+
+.dot-one {
+    top: 9%;
+    right: 12%;
+}
+
+.dot-two {
+    bottom: 12%;
+    left: 8%;
+    width: 9px;
+    height: 9px;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        padding: 0 4%;
+    }
+
+    .nav-links {
+        gap: 17px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr 0.9fr;
+        padding-left: 4%;
+        padding-right: 4%;
+    }
+
+    h1 {
+        font-size: clamp(48px, 6vw, 65px);
+        letter-spacing: -3px;
+    }
+
+    .intro {
+        font-size: 16px;
+    }
+
+    .hero-visual {
+        min-height: 520px;
+    }
+
+    .profile-image {
+        max-width: 420px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+    .navbar {
+        height: auto;
+        min-height: 75px;
+        align-items: flex-start;
+        flex-direction: column;
+        justify-content: center;
+        gap: 14px;
+        padding: 17px 5%;
+    }
+
+    .nav-links {
+        width: 100%;
+        gap: 19px;
+        overflow-x: auto;
+        padding-bottom: 3px;
+    }
+
+    .nav-links a {
+        white-space: nowrap;
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: auto;
+        grid-template-columns: 1fr;
+        padding: 60px 5% 35px;
+        gap: 20px;
+    }
+
+    h1 {
+        font-size: clamp(49px, 12vw, 72px);
+        letter-spacing: -3px;
+    }
+
+    .intro {
+        font-size: 16px;
+    }
+
+    .hero-visual {
+        min-height: auto;
+        padding-top: 10px;
+    }
+
+    .profile-image {
+        width: 100%;
+        max-width: 420px;
+        height: auto;
+    }
+
+    .dot-one {
+        top: 8%;
+        right: 5%;
+    }
+
+    .dot-two {
+        bottom: 8%;
+        left: 5%;
+    }
+}
+
+
+
+/* EDUCATION SECTION */
+
+.education-section {
+    padding: 90px 7% 100px;
+    background: rgba(255,255,255,0.58);
+    border-top: 1px solid rgba(25,45,70,0.08);
+}
+
+.education-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.education-heading {
+    max-width: 700px;
+    margin-bottom: 48px;
+}
+
+.education-kicker {
+    display: inline-block;
+    color: #2874e8;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+    margin-bottom: 15px;
+}
+
+.education-heading h2 {
+    color: #172033;
+    font-size: clamp(35px, 5vw, 52px);
+    letter-spacing: -2px;
+    line-height: 1.1;
+    margin-bottom: 18px;
+}
+
+.education-heading p {
+    color: #737f90;
+    font-size: 16px;
+    line-height: 1.85;
+}
+
+.education-timeline {
+    position: relative;
+    display: grid;
+    gap: 18px;
+}
+
+.education-timeline::before {
+    content: "";
+    position: absolute;
+    left: 22px;
+    top: 25px;
+    bottom: 25px;
+    width: 2px;
+    background: linear-gradient(#45bce9, #2874e8, #dcecff);
+}
+
+.education-item {
+    position: relative;
+    display: grid;
+    grid-template-columns: 46px 1fr;
+    gap: 18px;
+    align-items: start;
+}
+
+.education-marker {
+    position: relative;
+    z-index: 1;
+    width: 46px;
+    height: 46px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    color: #2874e8;
+    background: #eaf5ff;
+    border: 1px solid #cfe6ff;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.education-card {
+    padding: 25px 28px;
+    border: 1px solid #e5edf7;
+    border-radius: 18px;
+    background: rgba(255,255,255,0.88);
+    box-shadow: 0 10px 30px rgba(35,76,120,0.045);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.education-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 35px rgba(35,76,120,0.09);
+}
+
+.education-level {
+    display: inline-block;
+    color: #2874e8;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    margin-bottom: 9px;
+}
+
+.education-card h3 {
+    color: #172033;
+    font-size: 20px;
+    line-height: 1.35;
+    margin-bottom: 5px;
+}
+
+.education-location {
+    color: #8792a1;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 13px;
+}
+
+.education-card p {
+    color: #687587;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.education-result {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.education-result span {
+    padding: 7px 11px;
+    border-radius: 8px;
+    color: #2466b9;
+    background: #eef6ff;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.education-goal {
+    margin-top: 25px;
+    padding: 28px 30px;
+    border-radius: 18px;
+    color: white;
+    background: linear-gradient(115deg, #2268d8, #40b9df);
+    box-shadow: 0 14px 30px rgba(42,126,220,0.16);
+}
+
+.education-goal .education-level {
+    color: rgba(255,255,255,0.78);
+}
+
+.education-goal h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.education-goal p {
+    color: rgba(255,255,255,0.9);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+@media (max-width: 650px) {
+    .education-section {
+        padding: 65px 5% 75px;
+    }
+
+    .education-heading {
+        margin-bottom: 32px;
+    }
+
+    .education-item {
+        grid-template-columns: 38px 1fr;
+        gap: 12px;
+    }
+
+    .education-timeline::before {
+        left: 18px;
+    }
+
+    .education-marker {
+        width: 38px;
+        height: 38px;
+        font-size: 11px;
+    }
+
+    .education-card {
+        padding: 20px;
+        border-radius: 14px;
+    }
+
+    .education-card h3 {
+        font-size: 18px;
+    }
+
+    .education-card p,
+    .education-goal p {
+        font-size: 14px;
+    }
+
+    .education-goal {
+        padding: 23px 21px;
+    }
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 22px 15px;
+    color: #7b8492;
+    font-size: 14px;
+    border-top: 1px solid rgba(25,45,70,0.09);
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header class="navbar">
+
+    <a class="logo" href="index.html">
+        naresh<span>.</span>
+    </a>
+
+    <nav class="nav-links">
+        <a class="active" href="index.html">Home</a>
+        <a href="brain-b.html">Brain B.</a>
+        <a href="skills.html">Skills</a>
+        <a href="sports.html">Sports</a>
+        <a href="travel.html">Travel</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+</header>
+
+<!-- MAIN HERO SECTION -->
+
+<main class="hero">
+
+    <!-- LEFT SIDE CONTENT -->
+
+    <section class="hero-content">
+
+        <div class="eyebrow">
+            A LITTLE ABOUT ME
+        </div>
+
+        <h1>
+            Hi, I'm Naresh
+            <span>Pradhan.</span>
+        </h1>
+
+        <p class="intro">
+            A curious mind, always learning and exploring.
+            This is my little corner of the internet — a place
+            for the things I read, the skills I build, the
+            sports I enjoy and the places I hope to discover.
+        </p>
+
+        <a class="cta" href="contact.html">
+            Get to know me <span>↗</span>
+        </a>
+
+    </section>
+
+    <!-- RIGHT SIDE TRANSPARENT IMAGE -->
+
+    <section class="hero-visual">
+
+        <span class="dot dot-one"></span>
+        <span class="dot dot-two"></span>
+
+        <img src="./images/without bg.png" class="profile-image" alt="My Photo">
+
+    </section>
+
+</main>
+
+
+
+<!-- EDUCATION SECTION -->
+
+<section class="education-section" id="education">
+    <div class="education-inner">
+
+        <div class="education-heading">
+            <span class="education-kicker">MY ACADEMIC BACKGROUND</span>
+            <h2>My Educational Journey</h2>
+            <p>
+                My journey began in my hometown, Gorkha, where I took my first
+                steps in learning. Later, my family moved to Chitwan, where I
+                continued building my academic foundation and working towards
+                my future goals.
+            </p>
+        </div>
+
+        <div class="education-timeline">
+
+            <article class="education-item">
+                <div class="education-marker">01</div>
+                <div class="education-card">
+                    <span class="education-level">Early Education</span>
+                    <h3>Deep Jyoti English Boarding School</h3>
+                    <div class="education-location">Chainpur, Chitwan</div>
+                    <p>
+                        I completed my first two years of school here,
+                        studying Grades 1 and 2.
+                    </p>
+                    <div class="education-result">
+                        <span>Grades 1–2</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="education-item">
+                <div class="education-marker">02</div>
+                <div class="education-card">
+                    <span class="education-level">School Education</span>
+                    <h3>Jana Ekata Secondary School</h3>
+                    <div class="education-location">Chainpur, Chitwan</div>
+                    <p>
+                        I continued my school education at Jana Ekata
+                        Secondary School, studying from Grade 4 to Grade 8.
+                    </p>
+                    <div class="education-result">
+                        <span>Grades 4–8</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="education-item">
+                <div class="education-marker">03</div>
+                <div class="education-card">
+                    <span class="education-level">Secondary Education</span>
+                    <h3>Jana Jagriti Secondary School</h3>
+                    <div class="education-location">Pithuwa, Chitwan</div>
+                    <p>
+                        I completed my Secondary Education Examination (SEE)
+                        in 2077 B.S. and continued my higher secondary studies
+                        at the same institution, choosing Management as my major.
+                        I later completed my NEB examinations.
+                    </p>
+                    <div class="education-result">
+                        <span>SEE · 2077 B.S. · GPA 3.30</span>
+                        <span>NEB · CGPA 3.09</span>
+                        <span>Management</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="education-item">
+                <div class="education-marker">04</div>
+                <div class="education-card">
+                    <span class="education-level">Bachelor's Degree</span>
+                    <h3>Shaheed Smriti Multiple Campus</h3>
+                    <div class="education-location">Tandi, Chitwan</div>
+                    <p>
+                        I pursued my higher education here and completed my
+                        Bachelor's degree in 2081 B.S.
+                    </p>
+                    <div class="education-result">
+                        <span>Completed · 2081 B.S.</span>
+                        <span>55%</span>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+        <div class="education-goal">
+            <span class="education-level">Looking Ahead</span>
+            <h3>My Next Goal: MBA</h3>
+            <p>
+                I aspire to pursue a Master of Business Administration (MBA)
+                to strengthen my knowledge of business, management and
+                leadership, while preparing myself for greater professional
+                opportunities.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    © Copyright Naresh Pradhan · 2026
+</footer>
+
+</body>
+</html>
