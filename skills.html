@@ -93,15 +93,33 @@
       padding: 12px 0 55px;
     }
 
-    .eyebrow {
-      display: inline-block;
-      margin-bottom: 17px;
-      color: var(--blue);
-      font-size: 12px;
-      font-weight: 800;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-    }
+    
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 15px;
+    margin-bottom: 25px;
+    border: 1px solid var(--line);
+    border-radius: 30px;
+    background: rgba(255,255,255,0.75);
+    color: #2868bd;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    box-shadow: 0 5px 18px rgba(50,120,200,0.05);
+}
+
+.eyebrow::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #40b9df;
+    box-shadow: 0 0 0 4px rgba(69,188,233,0.12);
+}
+
 
     .hero h1 {
       margin-bottom: 22px;
@@ -410,7 +428,8 @@
 </header>
 <main class="container">
   <section class="hero">
-    <div class="eyebrow">A little about what I do</div>
+    
+<div class="eyebrow">CREATIVITY · SKILLS · GROWTH</div>
     <h1>Skills, ideas &amp;<br><span>creative work.</span></h1>
     <p>I enjoy learning new things, exploring creative tools, and turning ideas into something real. From graphic design and video editing to AI-powered creativity and productivity, I'm always experimenting, improving, and finding smarter ways to work. Here's a look at the tools I use and the projects I'm building along the way.</p>
   </section>
